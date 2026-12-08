@@ -1,0 +1,54 @@
+{
+  "mode": "crop",
+  "seed": 42,
+  "crop_seconds": 5.0,
+  "database_size": 520,
+  "requested": 20,
+  "successful": 20,
+  "failed": 0,
+  "coverage_percent": 100.0,
+  "mean_query_ms": 45.69298999995226,
+  "median_query_ms": 41.02549999970506,
+  "p95_query_ms": 67.7540150002642,
+  "metrics": {
+    "Original Hit@1": {
+      "hits": 14,
+      "valid_rate_percent": 70.0,
+      "all_rate_percent": 70.0
+    },
+    "Original Hit@5": {
+      "hits": 19,
+      "valid_rate_percent": 95.0,
+      "all_rate_percent": 95.0
+    },
+    "Category Hit@1 (exclude self)": {
+      "hits": 18,
+      "valid_rate_percent": 90.0,
+      "all_rate_percent": 90.0
+    },
+    "Category Hit@5 (exclude self)": {
+      "hits": 19,
+      "valid_rate_percent": 95.0,
+      "all_rate_percent": 95.0
+    }
+  },
+  "sample_categories": {
+    "Piano": 7,
+    "Guitar": 2,
+    "Violin": 3,
+    "Giao hưởng - Hoà Tấu": 1,
+    "EDM": 3,
+    "Jazz": 4
+  },
+  "comments": [
+    "Tren 20/20 truy van hop le, thoi gian trung binh la 45.693 ms/luot.",
+    "Tim lai ban goc: Top-1 14/20 (70.00%), Top-5 19/20 (95.00%).",
+    "Tim cung nhom (da loai ban goc): Top-1 18/20 (90.00%), Top-5 19/20 (95.00%).",
+    "Hit@5 tinh khi co it nhat mot ket qua dung trong 5 ket qua; khong phai Precision@5.",
+    "Nhan category lay tu thu muc, gom ca nhac cu va the loai; khong phai nhan giai dieu da kiem chung.",
+    "Thoi gian gom doc file, tien xu ly/cat, trich xuat, chuan hoa, tinh cosine va xep hang; khong gom nap CSDL, warm-up, in bang/ghi CSV.",
+    "Danh gia noi bo: tap truy van duoc lay tu chinh CSDL dung de fit scaler. Khong suy rong thanh do chinh xac tren tap doc lap.",
+    "Doan cat ngan 5 giay la bai thu nhan dien doan con cua ban goc; khac thoi luong voi vector tham chieu. Offset va thoi luong thuc te co trong CSV.",
+    "Tap mau nho va so luong nhom khong can bang; can them truy van doc lap de danh gia tong quat."
+  ]
+}

@@ -1,0 +1,5 @@
+﻿Metric,Hits,Valid,Rate_valid_percent,Rate_all_percent
+Original Hit@1,20,20,100.0,100.0
+Original Hit@5,20,20,100.0,100.0
+Category Hit@1 (exclude self),19,20,95.0,95.0
+Category Hit@5 (exclude self),20,20,100.0,100.0
